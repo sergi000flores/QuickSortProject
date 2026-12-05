@@ -1,4 +1,4 @@
-# Checklist de entrega (si falta algo, la calificación es N/A)
+# Checklist de entrega 
 
 ## 1. YouTube
 - [ ] Duración entre 15 y 20 min · 1080p · audio limpio
@@ -13,6 +13,6 @@
 - [ ] `README.md` con descripción, instrucciones, **capturas** y **tabla de resultados del benchmark con tiempos**
 
 ## 3. PDF
-- [ ] `docs/Presentacion_Quicksort_TecNM.pdf` con tu nombre (edita el .pptx y vuelve a exportar)
+- [ ] `docs/Presentacion_Quicksort_TecNM.pdf`
 - [ ] Logo oficial del TecNM en la portada (agrégalo en PowerPoint)
 - [ ] Diapositiva 17 con los tiempos de tu equipo

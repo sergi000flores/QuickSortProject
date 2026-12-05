@@ -3,7 +3,7 @@
 ## 1. YouTube
 - [ ] Duración entre 15 y 20 min · 1080p · audio limpio
 - [ ] Visibilidad **Público** (no Privado ni restringido) y listado
-- [ ] Capítulos (timestamps) en la descripción: ver `docs/GUION_VIDEO.md`
+- [ ] Capítulos (timestamps) en la descripción del video
 - [ ] Muestra la presentación **y** el entorno de desarrollo y ejecución
 
 ## 2. GitHub

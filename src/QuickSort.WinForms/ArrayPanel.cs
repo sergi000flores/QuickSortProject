@@ -216,7 +216,7 @@ public sealed class LegendPanel : Panel
             using (var br = new SolidBrush(color)) e.Graphics.FillRectangle(br, x, 8, 18, 18);
             e.Graphics.DrawRectangle(Pens.Gray, x, 8, 18, 18);
             TextRenderer.DrawText(e.Graphics, text, Font, new Point(x + 24, 6), Palette.Dark);
-            x += 24 + TextRenderer.MeasureText(text, Font).Width + 26;
+            x += 24 + TextRenderer.MeasureText(text, Font).Width + 14;
         }
     }
 }

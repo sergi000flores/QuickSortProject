@@ -134,7 +134,7 @@ src/
   QuickSort.Core/        biblioteca (algoritmo, métricas, trazador)
   QuickSort.Benchmark/   consola
   QuickSort.WinForms/    interfaz gráfica
-docs/                    presentación, guion del video, imágenes
+docs/                    presentación e imágenes
 scripts/                 historial de commits sugerido
 ```
 

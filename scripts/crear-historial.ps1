@@ -10,6 +10,6 @@ Commit "feat(core): trazador paso a paso para la interfaz" @("src/QuickSort.Core
 Commit "feat(benchmark): aplicación de consola con escenarios y CSV" @("src/QuickSort.Benchmark")
 Commit "feat(winforms): proyecto base y panel de dibujo" @("src/QuickSort.WinForms/QuickSort.WinForms.csproj", "src/QuickSort.WinForms/Program.cs", "src/QuickSort.WinForms/ArrayPanel.cs")
 Commit "feat(winforms): interfaz, orden, pivotes y resultados" @("src/QuickSort.WinForms/Form1.cs", "src/QuickSort.WinForms/Form1.Designer.cs")
-Commit "docs: presentación, guion del video e imágenes" @("docs")
+Commit "docs: presentación e imágenes" @("docs")
 Commit "docs: README con instrucciones y resultados" @("README.md", "scripts")
 git log --oneline

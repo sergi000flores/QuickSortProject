@@ -113,7 +113,7 @@ namespace QuickSort.WinForms
             pnlTop.Dock = DockStyle.Top;
             pnlTop.Location = new Point(0, 0);
             pnlTop.Name = "pnlTop";
-            pnlTop.Size = new Size(1180, 184);
+            pnlTop.Size = new Size(1180, 219);
             pnlTop.TabIndex = 0;
             // 
             // lblTipo
@@ -132,9 +132,9 @@ namespace QuickSort.WinForms
             flowTipos.Controls.Add(rbDouble);
             flowTipos.Controls.Add(rbChar);
             flowTipos.Controls.Add(rbString);
-            flowTipos.Location = new Point(120, 8);
+            flowTipos.Location = new Point(112, 8);
             flowTipos.Name = "flowTipos";
-            flowTipos.Size = new Size(700, 42);
+            flowTipos.Size = new Size(640, 42);
             flowTipos.TabIndex = 1;
             flowTipos.WrapContents = false;
             // 
@@ -144,7 +144,7 @@ namespace QuickSort.WinForms
             rbInt.Checked = true;
             rbInt.Location = new Point(3, 3);
             rbInt.Name = "rbInt";
-            rbInt.Size = new Size(165, 34);
+            rbInt.Size = new Size(150, 34);
             rbInt.TabIndex = 0;
             rbInt.TabStop = true;
             rbInt.Text = "Enteros (int)";
@@ -154,9 +154,9 @@ namespace QuickSort.WinForms
             // rbDouble
             // 
             rbDouble.Appearance = Appearance.Button;
-            rbDouble.Location = new Point(174, 3);
+            rbDouble.Location = new Point(159, 3);
             rbDouble.Name = "rbDouble";
-            rbDouble.Size = new Size(165, 34);
+            rbDouble.Size = new Size(150, 34);
             rbDouble.TabIndex = 1;
             rbDouble.Text = "Decimales (double)";
             rbDouble.TextAlign = ContentAlignment.MiddleCenter;
@@ -165,9 +165,9 @@ namespace QuickSort.WinForms
             // rbChar
             // 
             rbChar.Appearance = Appearance.Button;
-            rbChar.Location = new Point(345, 3);
+            rbChar.Location = new Point(315, 3);
             rbChar.Name = "rbChar";
-            rbChar.Size = new Size(165, 34);
+            rbChar.Size = new Size(150, 34);
             rbChar.TabIndex = 2;
             rbChar.Text = "Caracteres (char)";
             rbChar.TextAlign = ContentAlignment.MiddleCenter;
@@ -176,9 +176,9 @@ namespace QuickSort.WinForms
             // rbString
             // 
             rbString.Appearance = Appearance.Button;
-            rbString.Location = new Point(516, 3);
+            rbString.Location = new Point(471, 3);
             rbString.Name = "rbString";
-            rbString.Size = new Size(165, 34);
+            rbString.Size = new Size(150, 34);
             rbString.TabIndex = 3;
             rbString.Text = "Texto (string)";
             rbString.TextAlign = ContentAlignment.MiddleCenter;
@@ -188,20 +188,20 @@ namespace QuickSort.WinForms
             // 
             lblOrden.AutoSize = true;
             lblOrden.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            lblOrden.Location = new Point(840, 16);
+            lblOrden.Location = new Point(12, 105);
             lblOrden.Name = "lblOrden";
             lblOrden.Size = new Size(55, 19);
-            lblOrden.TabIndex = 2;
+            lblOrden.TabIndex = 4;
             lblOrden.Text = "Orden:";
             // 
             // flowOrden
             // 
             flowOrden.Controls.Add(rbAsc);
             flowOrden.Controls.Add(rbDesc);
-            flowOrden.Location = new Point(900, 8);
+            flowOrden.Location = new Point(112, 95);
             flowOrden.Name = "flowOrden";
-            flowOrden.Size = new Size(272, 42);
-            flowOrden.TabIndex = 3;
+            flowOrden.Size = new Size(202, 42);
+            flowOrden.TabIndex = 5;
             flowOrden.WrapContents = false;
             // 
             // rbAsc
@@ -210,7 +210,7 @@ namespace QuickSort.WinForms
             rbAsc.Checked = true;
             rbAsc.Location = new Point(3, 3);
             rbAsc.Name = "rbAsc";
-            rbAsc.Size = new Size(128, 34);
+            rbAsc.Size = new Size(92, 34);
             rbAsc.TabIndex = 0;
             rbAsc.TabStop = true;
             rbAsc.Text = "Ascendente";
@@ -220,9 +220,9 @@ namespace QuickSort.WinForms
             // rbDesc
             // 
             rbDesc.Appearance = Appearance.Button;
-            rbDesc.Location = new Point(137, 3);
+            rbDesc.Location = new Point(101, 3);
             rbDesc.Name = "rbDesc";
-            rbDesc.Size = new Size(128, 34);
+            rbDesc.Size = new Size(98, 34);
             rbDesc.TabIndex = 1;
             rbDesc.Text = "Descendente";
             rbDesc.TextAlign = ContentAlignment.MiddleCenter;
@@ -232,10 +232,10 @@ namespace QuickSort.WinForms
             // 
             lblPivote.AutoSize = true;
             lblPivote.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            lblPivote.Location = new Point(12, 66);
+            lblPivote.Location = new Point(12, 60);
             lblPivote.Name = "lblPivote";
             lblPivote.Size = new Size(56, 19);
-            lblPivote.TabIndex = 4;
+            lblPivote.TabIndex = 2;
             lblPivote.Text = "Pivote:";
             // 
             // flowPivote
@@ -244,10 +244,10 @@ namespace QuickSort.WinForms
             flowPivote.Controls.Add(rbPivLast);
             flowPivote.Controls.Add(rbPivRandom);
             flowPivote.Controls.Add(rbPivMedian);
-            flowPivote.Location = new Point(120, 58);
+            flowPivote.Location = new Point(112, 51);
             flowPivote.Name = "flowPivote";
-            flowPivote.Size = new Size(900, 42);
-            flowPivote.TabIndex = 5;
+            flowPivote.Size = new Size(648, 42);
+            flowPivote.TabIndex = 3;
             flowPivote.WrapContents = false;
             // 
             // rbPivFirst
@@ -255,7 +255,7 @@ namespace QuickSort.WinForms
             rbPivFirst.Appearance = Appearance.Button;
             rbPivFirst.Location = new Point(3, 3);
             rbPivFirst.Name = "rbPivFirst";
-            rbPivFirst.Size = new Size(200, 34);
+            rbPivFirst.Size = new Size(154, 34);
             rbPivFirst.TabIndex = 0;
             rbPivFirst.Text = "Primer elemento";
             rbPivFirst.TextAlign = ContentAlignment.MiddleCenter;
@@ -265,9 +265,9 @@ namespace QuickSort.WinForms
             // 
             rbPivLast.Appearance = Appearance.Button;
             rbPivLast.Checked = true;
-            rbPivLast.Location = new Point(209, 3);
+            rbPivLast.Location = new Point(163, 3);
             rbPivLast.Name = "rbPivLast";
-            rbPivLast.Size = new Size(200, 34);
+            rbPivLast.Size = new Size(154, 34);
             rbPivLast.TabIndex = 1;
             rbPivLast.TabStop = true;
             rbPivLast.Text = "Último elemento";
@@ -277,9 +277,9 @@ namespace QuickSort.WinForms
             // rbPivRandom
             // 
             rbPivRandom.Appearance = Appearance.Button;
-            rbPivRandom.Location = new Point(415, 3);
+            rbPivRandom.Location = new Point(323, 3);
             rbPivRandom.Name = "rbPivRandom";
-            rbPivRandom.Size = new Size(200, 34);
+            rbPivRandom.Size = new Size(154, 34);
             rbPivRandom.TabIndex = 2;
             rbPivRandom.Text = "Selección aleatoria";
             rbPivRandom.TextAlign = ContentAlignment.MiddleCenter;
@@ -288,9 +288,9 @@ namespace QuickSort.WinForms
             // rbPivMedian
             // 
             rbPivMedian.Appearance = Appearance.Button;
-            rbPivMedian.Location = new Point(621, 3);
+            rbPivMedian.Location = new Point(483, 3);
             rbPivMedian.Name = "rbPivMedian";
-            rbPivMedian.Size = new Size(200, 34);
+            rbPivMedian.Size = new Size(154, 34);
             rbPivMedian.TabIndex = 3;
             rbPivMedian.Text = "Mediana de tres";
             rbPivMedian.TextAlign = ContentAlignment.MiddleCenter;
@@ -300,7 +300,7 @@ namespace QuickSort.WinForms
             // 
             lblCantidad.AutoSize = true;
             lblCantidad.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            lblCantidad.Location = new Point(12, 116);
+            lblCantidad.Location = new Point(326, 105);
             lblCantidad.Name = "lblCantidad";
             lblCantidad.Size = new Size(73, 19);
             lblCantidad.TabIndex = 6;
@@ -308,19 +308,19 @@ namespace QuickSort.WinForms
             // 
             // nudCount
             // 
-            nudCount.Location = new Point(120, 112);
+            nudCount.Location = new Point(402, 102);
             nudCount.Maximum = new decimal(new int[] { 100000, 0, 0, 0 });
             nudCount.Minimum = new decimal(new int[] { 2, 0, 0, 0 });
             nudCount.Name = "nudCount";
-            nudCount.Size = new Size(100, 25);
+            nudCount.Size = new Size(64, 25);
             nudCount.TabIndex = 7;
             nudCount.Value = new decimal(new int[] { 8, 0, 0, 0 });
             // 
             // btnGenerate
             // 
-            btnGenerate.Location = new Point(235, 108);
+            btnGenerate.Location = new Point(474, 98);
             btnGenerate.Name = "btnGenerate";
-            btnGenerate.Size = new Size(190, 36);
+            btnGenerate.Size = new Size(137, 36);
             btnGenerate.TabIndex = 8;
             btnGenerate.Text = "Generar aleatoria";
             btnGenerate.UseVisualStyleBackColor = true;
@@ -328,9 +328,9 @@ namespace QuickSort.WinForms
             // 
             // btnLoad
             // 
-            btnLoad.Location = new Point(431, 108);
+            btnLoad.Location = new Point(617, 98);
             btnLoad.Name = "btnLoad";
-            btnLoad.Size = new Size(190, 36);
+            btnLoad.Size = new Size(145, 36);
             btnLoad.TabIndex = 9;
             btnLoad.Text = "Cargar archivo...";
             btnLoad.UseVisualStyleBackColor = true;
@@ -340,7 +340,7 @@ namespace QuickSort.WinForms
             // 
             lblManual.AutoSize = true;
             lblManual.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            lblManual.Location = new Point(645, 116);
+            lblManual.Location = new Point(12, 148);
             lblManual.Name = "lblManual";
             lblManual.Size = new Size(77, 19);
             lblManual.TabIndex = 10;
@@ -348,16 +348,18 @@ namespace QuickSort.WinForms
             // 
             // txtManual
             // 
-            txtManual.Location = new Point(730, 112);
+            txtManual.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
+            txtManual.Location = new Point(112, 145);
             txtManual.Name = "txtManual";
-            txtManual.Size = new Size(320, 25);
+            txtManual.Size = new Size(912, 25);
             txtManual.TabIndex = 11;
             // 
             // btnManual
             // 
-            btnManual.Location = new Point(1060, 108);
+            btnManual.Anchor = AnchorStyles.Top | AnchorStyles.Right;
+            btnManual.Location = new Point(1034, 141);
             btnManual.Name = "btnManual";
-            btnManual.Size = new Size(110, 36);
+            btnManual.Size = new Size(130, 36);
             btnManual.TabIndex = 12;
             btnManual.Text = "Usar";
             btnManual.UseVisualStyleBackColor = true;
@@ -365,11 +367,11 @@ namespace QuickSort.WinForms
             // 
             // lblHint
             // 
-            lblHint.AutoSize = true;
+            lblHint.Anchor = AnchorStyles.Top | AnchorStyles.Left | AnchorStyles.Right;
             lblHint.ForeColor = Color.FromArgb(91, 100, 112);
-            lblHint.Location = new Point(12, 154);
+            lblHint.Location = new Point(12, 180);
             lblHint.Name = "lblHint";
-            lblHint.Size = new Size(0, 19);
+            lblHint.Size = new Size(1156, 36);
             lblHint.TabIndex = 13;
             // 
             // tabMain
@@ -378,18 +380,18 @@ namespace QuickSort.WinForms
             tabMain.Controls.Add(tabFinal);
             tabMain.Dock = DockStyle.Fill;
             tabMain.Font = new Font("Segoe UI", 11F);
-            tabMain.Location = new Point(0, 0);
+            tabMain.Location = new Point(0, 219);
             tabMain.Name = "tabMain";
             tabMain.SelectedIndex = 0;
-            tabMain.Size = new Size(1180, 749);
+            tabMain.Size = new Size(1180, 530);
             tabMain.TabIndex = 1;
             // 
             // tabStep
             // 
             tabStep.Controls.Add(arrayPanel);
+            tabStep.Controls.Add(lstSteps);
             tabStep.Controls.Add(legend);
             tabStep.Controls.Add(lblStepTitle);
-            tabStep.Controls.Add(lstSteps);
             tabStep.Controls.Add(pnlMessage);
             tabStep.Controls.Add(pnlControls);
             tabStep.Location = new Point(4, 29);
@@ -454,7 +456,7 @@ namespace QuickSort.WinForms
             pnlMessage.Location = new Point(0, 476);
             pnlMessage.Name = "pnlMessage";
             pnlMessage.Padding = new Padding(14, 8, 14, 8);
-            pnlMessage.Size = new Size(1172, 140);
+            pnlMessage.Size = new Size(1172, 110);
             pnlMessage.TabIndex = 4;
             // 
             // lblMessage
@@ -490,7 +492,7 @@ namespace QuickSort.WinForms
             pnlControls.Dock = DockStyle.Bottom;
             pnlControls.Location = new Point(0, 616);
             pnlControls.Name = "pnlControls";
-            pnlControls.Size = new Size(1172, 100);
+            pnlControls.Size = new Size(1172, 88);
             pnlControls.TabIndex = 5;
             // 
             // btnFirst
@@ -546,7 +548,7 @@ namespace QuickSort.WinForms
             // lblSpeed
             // 
             lblSpeed.AutoSize = true;
-            lblSpeed.Location = new Point(590, 20);
+            lblSpeed.Location = new Point(12, 60);
             lblSpeed.Name = "lblSpeed";
             lblSpeed.Size = new Size(78, 20);
             lblSpeed.TabIndex = 5;
@@ -554,19 +556,20 @@ namespace QuickSort.WinForms
             // 
             // trackSpeed
             // 
-            trackSpeed.Location = new Point(678, 10);
+            trackSpeed.AutoSize = false;
+            trackSpeed.Location = new Point(100, 53);
             trackSpeed.Minimum = 1;
             trackSpeed.Name = "trackSpeed";
-            trackSpeed.Size = new Size(150, 45);
+            trackSpeed.Size = new Size(150, 34);
             trackSpeed.TabIndex = 6;
             trackSpeed.Value = 5;
             trackSpeed.Scroll += trackSpeed_Scroll;
             // 
             // btnResult
             // 
-            btnResult.Location = new Point(850, 10);
+            btnResult.Location = new Point(580, 10);
             btnResult.Name = "btnResult";
-            btnResult.Size = new Size(180, 42);
+            btnResult.Size = new Size(174, 42);
             btnResult.TabIndex = 7;
             btnResult.Text = "Ver resultado";
             btnResult.UseVisualStyleBackColor = true;
@@ -575,7 +578,7 @@ namespace QuickSort.WinForms
             // lblCounter
             // 
             lblCounter.AutoSize = true;
-            lblCounter.Location = new Point(14, 66);
+            lblCounter.Location = new Point(265, 60);
             lblCounter.Name = "lblCounter";
             lblCounter.Size = new Size(0, 20);
             lblCounter.TabIndex = 8;
@@ -750,10 +753,10 @@ namespace QuickSort.WinForms
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1180, 749);
-            Controls.Add(pnlTop);
             Controls.Add(tabMain);
+            Controls.Add(pnlTop);
             Font = new Font("Segoe UI", 10F);
-            MinimumSize = new Size(1100, 700);
+            MinimumSize = new Size(800, 700);
             Name = "Form1";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Quicksort - Análisis y benchmarking (TecNM Campus Monclova)";

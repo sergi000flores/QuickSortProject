@@ -1,0 +1,28 @@
+## Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.pdb
+*.cache
+*.log
+*.tmp
+*.nupkg
+TestResults/
+BenchmarkDotNet.Artifacts/
+.idea/
+.vscode/
+## Resultados generados al ejecutar el benchmark (se pegan en el README)
+benchmark_results.csv
+benchmark_results.md
+## Sistema operativo
+Thumbs.db
+.DS_Store
